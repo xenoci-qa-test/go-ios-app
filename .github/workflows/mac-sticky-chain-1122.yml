@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   mac:
-    runs-on: xenoci-macos
+    runs-on: xenobox-macos-latest
     timeout-minutes: 10
     steps:
       - name: verify and write
